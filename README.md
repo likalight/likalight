@@ -23,13 +23,13 @@ I connect interfaces, APIs, and AI into software that makes a useful job easier.
 ## Selected builds
 
 <p align="center">
-<a href="https://github.com/likalight/ledgerpilot"><img src="./project-ledgerpilot.svg" width="49%" alt="LedgerPilot: AI-assisted finance operations for Singapore SMEs. Document extraction and reconciliation with human approval. Next.js, PostgreSQL, LLMs." /></a>
-<a href="https://github.com/likalight/along"><img src="./project-along.svg" width="49%" alt="Along: conversational shopping with shared voice and text context, inspectable evidence, and simulated checkout. TypeScript, voice agents, Docker." /></a>
+<a href="https://github.com/likalight/ledgerpilot"><img src="./project-ledgerpilot.svg" width="420" alt="LedgerPilot: AI-assisted finance operations for Singapore SMEs. Document extraction and reconciliation with human approval. Next.js, PostgreSQL, LLMs." /></a>
+<a href="https://github.com/likalight/along"><img src="./project-along.svg" width="420" alt="Along: conversational shopping with shared voice and text context, inspectable evidence, and simulated checkout. TypeScript, voice agents, Docker." /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/likalight/live-commerce-producer"><img src="./project-live-commerce.svg" width="49%" alt="Live Commerce Producer: grounded buyer answers, escalation, and real-time assistance for solo livestream sellers. React, Supabase, LangChain." /></a>
-<a href="https://github.com/likalight/apisentry"><img src="./project-apisentry.svg" width="49%" alt="APISentry: reads API change feeds, identifies affected code, and proposes fixes in pull requests. JavaScript developer tooling from Retia Labs." /></a>
+<a href="https://github.com/likalight/live-commerce-producer"><img src="./project-live-commerce.svg" width="420" alt="Live Commerce Producer: grounded buyer answers, escalation, and real-time assistance for solo livestream sellers. React, Supabase, LangChain." /></a>
+<a href="https://github.com/likalight/apisentry"><img src="./project-apisentry.svg" width="420" alt="APISentry: reads API change feeds, identifies affected code, and proposes fixes in pull requests. JavaScript developer tooling from Retia Labs." /></a>
 </p>
 
 **[LedgerPilot](https://github.com/likalight/ledgerpilot)** · MVP · [Live demo](https://ledgerpilot-rho.vercel.app)<br/>
@@ -126,4 +126,3 @@ Typeface used by the original portrait and activity graphics: [JetBrains Mono](h
 <samp>PRODUCT THINKING. ENGINEERING DEPTH.</samp>
 
 </div>
-
