@@ -1,177 +1,166 @@
 <div align="center">
 
-<img src="./ascii.svg" width="500" alt="ASCII portrait of Kalairaajan Thiagarajan, typing itself out row by row"/>
+<img src="./ascii.svg" width="320" alt="Animated ASCII portrait of Kalai" />
 
-### Kalairaajan Thiagarajan
+# Kalai
 
-<samp>applied computing (fintech) · singapore institute of technology · singapore</samp>
+### Product thinking. AI engineering. Software people can use.
 
-<a href="https://linkedin.com/in/kalairaajan">linkedin</a> ·
-<a href="mailto:kalairaajan@gmail.com">email</a> ·
-<a href="https://github.com/likalight?tab=repositories">repositories</a>
+<samp>Kalairaajan Thiagarajan · Singapore · Applied Computing (FinTech), SIT</samp>
+
+<br/><br/>
+
+<a href="https://kalai.pages.dev"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/kalairaajan"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:kalairaajan@gmail.com"><img src="https://img.shields.io/badge/Let's_talk-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kalai" /></a>
+
+<br/><br/>
+
+**I build products from the user workflow to the AI and APIs behind it.**<br/>
+Interfaces, retrieval, agents, and evaluation — connected into useful experiences.
 
 </div>
 
 <br/>
 
-> I work on the operations side of software — incident automation, retrieval
-> systems, and the evaluation harnesses that decide whether either of them is
-> actually working.
+## How I build
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>01 / Understand</h3>
+<p>Start with the person, the problem, and the decision the product needs to make easier.</p>
+</td>
+<td width="33%" valign="top">
+<h3>02 / Build</h3>
+<p>Connect thoughtful interfaces with APIs, data, and AI that serve the workflow.</p>
+</td>
+<td width="33%" valign="top">
+<h3>03 / Evaluate</h3>
+<p>Make evidence inspectable, test failure cases, and keep people in control of consequential actions.</p>
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="./hd-about.svg" width="880" alt="about"/>
+## Selected builds
 
-Third year of a BSc (Honours) in Applied Computing (FinTech) at the Singapore<br/>
-Institute of Technology, graduating August 2027. Before that, two years as an<br/>
-intelligence analyst, which is where the habit of trusting measurement over<br/>
-intuition comes from.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/likalight/ledgerpilot">LedgerPilot ↗</a></h3>
+<p><strong>Less finance admin for Singapore SMEs.</strong></p>
+<p>An MVP combining document extraction, reconciliation, and a finance copilot. AI suggests; users review and approve. Figures come from database queries, with an audit trail behind each decision.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>LLMs</code></p>
+<p><a href="https://github.com/likalight/ledgerpilot">Code</a> · <a href="https://ledgerpilot-rho.vercel.app">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/likalight/along">Along ↗</a></h3>
+<p><strong>Talk through your next purchase.</strong></p>
+<p>A conversational shopping prototype with shared text and voice context. Compare offers, revise requirements, inspect evidence, and approve a simulated purchase.</p>
+<p><code>Next.js</code> <code>Voice agents</code> <code>TypeScript</code> <code>Docker</code></p>
+<p><a href="https://github.com/likalight/along">Code &amp; walkthrough</a> · Hackathon prototype</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/likalight/live-commerce-producer">Live Commerce Producer ↗</a></h3>
+<p><strong>A backstage assistant for solo sellers.</strong></p>
+<p>A hackathon build that answers buyer questions from product facts, escalates uncertainty, checks risky claims, and streams decisions to the host and buyers.</p>
+<p><code>React</code> <code>Supabase Realtime</code> <code>LangChain</code></p>
+<p><a href="https://github.com/likalight/live-commerce-producer">Code &amp; walkthrough</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/likalight/apisentry">APISentry ↗</a></h3>
+<p><strong>Keep up when external APIs change.</strong></p>
+<p>A developer tool that reads vendor change feeds, finds affected code, and opens a pull request with a proposed fix. A product of Retia Labs.</p>
+<p><code>JavaScript</code> <code>Developer tooling</code> <code>Automation</code></p>
+<p><a href="https://github.com/likalight/apisentry">Explore the code</a></p>
+</td>
+</tr>
+</table>
 
-Most of what I build is unglamorous by design: a runbook that fires before the<br/>
-on-call engineer wakes up, an ETL job that turns ten gigabytes of chat logs into<br/>
-twelve categories worth acting on, an eval harness that blocks a release. The<br/>
-interesting part is never the model. It is what happens when the model is wrong.
+<details>
+<summary><strong>More work: mobile products, retrieval &amp; evaluation</strong></summary>
 
-<br/>
+- **GlossRide** — driver onboarding, job allocation, invoicing, and Stripe payouts with React Native and Node.js.
+- **FinSight AI** — retrieval over financial filings, with page-level citations and answer-quality evaluation.
+- **Rezonate** — chatbot evaluation and conversation analysis, backed by distributed data processing.
 
-<img src="./hd-now.svg" width="880" alt="now"/>
-
-<samp>&nbsp;→&nbsp;</samp> Finishing my degree at SIT, and building in the open<br/>
-<samp>&nbsp;→&nbsp;</samp> Available for a full-time internship, January to August 2027<br/>
-<samp>&nbsp;→&nbsp;</samp> Currently reading about agent evaluation and failure taxonomies
-
-<br/>
-
-<img src="./hd-work.svg" width="880" alt="work"/>
-
-**Systems Engineer Intern** — Visa, Operations & Infrastructure (Containers)<br/>
-<samp>may 2026 – jul 2026 · kubernetes, bash, linux, python, mcp, rag</samp>
-
-Analysed 3,500 historical Kubernetes incidents, found that 18% were recurring<br/>
-failures, and wrote the Bash remediation workflows for them. Built an AI triage<br/>
-agent that diagnoses each incoming incident and hands the on-call engineer a<br/>
-remediation plan before they engage — 40% off time-to-resolution. Shipped<br/>
-read-only `kubectl` diagnostics and auto-healing runbooks to 12 production<br/>
-clusters with zero disruption to live workloads, and tuned Prometheus and<br/>
-Grafana alert rules down by 25% of their false positives.
-
-**Machine Learning Engineer Intern** — NVIDIA, SIT × NVIDIA AI Centre<br/>
-<samp>may 2025 – aug 2025 · pytorch, hugging face, mlflow, graph-rag</samp>
-
-Built a graph-RAG pipeline over public rail safety reports that surfaces prior<br/>
-incidents and their mitigations, at 85% accuracy on hazard-factor detection.<br/>
-Fine-tuned TranSent-X, a RoBERTa model for Singapore transport sentiment, 32%<br/>
-more accurate than off-the-shelf baselines. Wrote the LLM evaluation framework —<br/>
-response-quality checks, behavioural tests, a failure taxonomy — that caught the<br/>
-regressions and cut pilot defect rates by 40%.
-
-**Intelligence Research Analyst** — Digital Intelligence Service<br/>
-<samp>jul 2022 – jul 2024 · python, sql, arcgis, opencv, azure</samp>
-
-Ingestion pipelines across AIS vessel tracking, ADS-B, satellite imagery and<br/>
-geotagged social media, feeding 700+ intelligence products a year. Fused those<br/>
-streams into GEOINT movement-anomaly workflows, cutting manual data-fusion time<br/>
-by 25% across ten cross-unit teams.
-
-**Business Analyst Intern** — Scoot, Cabin Services<br/>
-<samp>oct 2021 – jun 2022 · sql, python, tableau, power bi, sharepoint</samp>
-
-Took the Cabin Crew Assist App from requirements through UAT to production, and<br/>
-built the compliance dashboards behind a 15% improvement in monitored outcomes.
+</details>
 
 <br/>
 
-<img src="./hd-builds.svg" width="880" alt="builds"/>
+## My toolkit
 
-**FinSight AI** — financial intelligence platform<br/>
-<samp>fastapi · next.js · postgresql · pgvector · docker · github actions</samp>
+<p>
+<img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-Agentic RAG over the annual filings of 20+ SGX companies. Decomposes a<br/>
-multi-step question into sub-queries and answers with page-level citations.<br/>
-Retrieval is full-text plus pgvector, fused by reciprocal rank and reranked by a<br/>
-cross-encoder. A RAGAS pipeline in CI holds it to 87% answer faithfulness and<br/>
-blocks the merge when it slips.
-
-**Rezonate** — chatbot evaluation platform<br/>
-<samp>aws (ec2, s3) · pyspark · hdfs · fastapi · grafana</samp>
-
-An LLM-as-judge framework scoring 5,000+ patient-chatbot conversations for<br/>
-response quality, hallucination rate, intent resolution and escalation need.<br/>
-Distributed PySpark ETL over 10+ GB of raw logs, with anomaly detection to<br/>
-surface the twelve intent categories that needed retraining.
-
-**GlossRide** — driver payments app<br/>
-<samp>react native · node.js · express · stripe</samp>
-
-Onboarding, job allocation, invoicing and Stripe payouts, in production with 33<br/>
-private-hire drivers on iOS and Android.
-
-**Two-time hackathon runner-up**<br/>
-<samp>agent forge ai · smu ai club × agnes ai</samp>
-
-Second place at both: an insurance-claim adjudication system that turns dashcam<br/>
-evidence into approve/review/reject decisions, and a rental-inspection platform<br/>
-that generates evidence-backed damage reports.
+| Product & interfaces | AI & data | Delivery & reliability |
+| :--- | :--- | :--- |
+| React, Next.js, React Native | PyTorch, Hugging Face, LangChain | Docker, Kubernetes, GitHub Actions |
+| TypeScript, Node.js, FastAPI | RAG, MCP, LLM evaluation | AWS, Azure, Grafana, MLflow |
+| User workflows, UAT | PostgreSQL, pgvector, SQL, PySpark | CI, observability, regression checks |
 
 <br/>
 
-<img src="./hd-stack.svg" width="880" alt="stack"/>
+## Experience, briefly
 
-<samp>languages&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;python, sql, bash, typescript, javascript, java, c++</samp><br/>
-<samp>ai&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pytorch, hugging face, scikit-learn, langchain, mcp, rag, llm eval</samp><br/>
-<samp>web & data&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fastapi, next.js, react, node, postgresql, pgvector, pyspark</samp><br/>
-<samp>infrastructure&nbsp;&nbsp;&nbsp;kubernetes, docker, aws, azure, linux, github actions</samp><br/>
-<samp>observability&nbsp;&nbsp;&nbsp;&nbsp;prometheus, grafana, mlflow</samp>
+**Visa** · AI-assisted incident triage and Kubernetes workflows<br/>
+**SIT × NVIDIA AI Centre** · Graph-RAG, sentiment models, and LLM evaluation<br/>
+**Digital Intelligence Service** · Data pipelines and geospatial analysis<br/>
+**Scoot** · Requirements, UAT, and delivery of the Cabin Crew Assist App
 
 <br/>
 
-<img src="./hd-activity.svg" width="880" alt="activity"/>
+## Building in the open
+
+<p align="center">
+<img src="./stats.svg" width="49%" alt="Contribution totals for the last 365 days" />
+<img src="./streak.svg" width="49%" alt="Current and longest contribution streaks" />
+</p>
+
+<img src="./year.svg" width="100%" alt="A year of contributions, one character per day" />
+
+<details>
+<summary>Languages across my public repositories</summary>
+<br/>
+<img src="./langs.svg" width="100%" alt="Top languages across public repositories" />
+</details>
+
+<details>
+<summary>Behind this README</summary>
+
+The animated portrait and activity cards are generated in this repository. The activity cards update nightly through GitHub Actions; the compact technology badges come from Shields.io.
+
+- <code>scripts/make_ascii_svg.py</code> — image processing and row-by-row SVG animation.
+- <code>scripts/generate_stats.py</code> — contribution cards generated from the GitHub GraphQL API.
+- <code>scripts/fontkit.py</code> — embedded, subsetted JetBrains Mono.
+
+[How the profile generates itself](https://agreeable-credit-859.notion.site/A-GitHub-profile-that-generates-itself-3abedfe9a65a81e4afc9daed90cb4e7e) · [ASCII portrait inspiration](https://burly-handstand-0dc.notion.site/ASCII-Portrait-README-Guide-3a3e3f86338481f0b545ec8120bbf604)<br/>
+Typeface: [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), SIL OFL 1.1.
+
+</details>
+
+<br/>
+
+---
 
 <div align="center">
 
-<img src="./stats.svg" width="434" alt="contribution totals for the last 365 days"/>
-<img src="./streak.svg" width="434" alt="current and longest contribution streaks"/>
+### Have a useful problem to solve?
 
-<img src="./langs.svg" width="880" alt="top languages across public repositories"/>
+I'm interested in product engineering, applied AI, and building software people want to use.
 
-<img src="./year.svg" width="880" alt="a year of contributions, one character per day"/>
+**[See my work](https://kalai.pages.dev)** · **[Connect on LinkedIn](https://linkedin.com/in/kalairaajan)** · **[Email me](mailto:kalairaajan@gmail.com)**
 
 </div>
-
-<br/>
-
-<img src="./hd-how-this-page-works.svg" width="880" alt="how this page works"/>
-
-Every graphic above is drawn inside this repository. There are no third-party<br/>
-cards, no external image hosts, and no requests leaving GitHub — so there is<br/>
-nothing here that can rate-limit, 503, or quietly go dark.
-
-<samp>&nbsp;→&nbsp;</samp> `scripts/make_ascii_svg.py` — photo to self-typing portrait. rembg cut-out,<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bilateral filter, CLAHE, a darkening curve, then 13 characters of ramp.<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The typing is SMIL — a clip rect per row, staggered, `fill="freeze"`.<br/>
-<samp>&nbsp;→&nbsp;</samp> `scripts/generate_stats.py` — the four data cards, from the GitHub GraphQL<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;API using only the standard library. Runs nightly, commits only on change.<br/>
-<samp>&nbsp;→&nbsp;</samp> `scripts/make_headings.py` — the section headings, so they can be set in a<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;typeface GitHub would otherwise strip.<br/>
-<samp>&nbsp;→&nbsp;</samp> `scripts/fontkit.py` — subsets JetBrains Mono and inlines it as base64. An<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;external font URL cannot work: these load through `<img>`, and browsers<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;refuse subresource fetches for image documents.
-
-Two details keep the nightly job honest. The contribution window is pinned to<br/>
-whole UTC days, or every run would re-bucket the weeks and commit a changed<br/>
-sparkline forever. And repositories are filtered to public only, so the numbers<br/>
-do not depend on whose token asked.
-
-Full write-up of the approach:<br/>
-[A GitHub profile that generates itself](https://agreeable-credit-859.notion.site/A-GitHub-profile-that-generates-itself-3abedfe9a65a81e4afc9daed90cb4e7e).<br/>
-Portrait pipeline adapted from the<br/>
-[ASCII Portrait README Guide](https://burly-handstand-0dc.notion.site/ASCII-Portrait-README-Guide-3a3e3f86338481f0b545ec8120bbf604).<br/>
-Typeface: [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), SIL OFL 1.1.
-
-<br/>
-
-<img src="./hd-contact.svg" width="880" alt="contact"/>
-
-<samp>&nbsp;→&nbsp;</samp> <a href="mailto:kalairaajan@gmail.com">kalairaajan@gmail.com</a><br/>
-<samp>&nbsp;→&nbsp;</samp> <a href="https://linkedin.com/in/kalairaajan">linkedin.com/in/kalairaajan</a><br/>
-<samp>&nbsp;→&nbsp;</samp> Singapore
